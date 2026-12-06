@@ -3,79 +3,74 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>자기소개</title>
+  <title>실수</title>
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      background: #0f0f0f;
-      color: #e5e5e5;
       min-height: 100vh;
       display: flex;
       align-items: center;
       justify-content: center;
+      background: #0a0a0a;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: #fff;
       padding: 20px;
     }
+
     .card {
-      max-width: 420px;
-      width: 100%;
-      background: #1a1a1a;
-      border-radius: 16px;
-      padding: 32px 28px;
+      background: #161616;
+      border-radius: 24px;
+      padding: 40px 36px;
       text-align: center;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+      max-width: 360px;
+      width: 100%;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+      border: 1px solid #222;
     }
+
     .avatar {
-      width: 96px;
-      height: 96px;
+      width: 110px;
+      height: 110px;
       border-radius: 50%;
       object-fit: cover;
-      margin-bottom: 20px;
-      border: 3px solid #333;
-    }
-    h1 {
-      font-size: 1.6rem;
-      margin-bottom: 8px;
-    }
-    .bio {
-      color: #aaa;
-      font-size: 0.95rem;
-      line-height: 1.5;
       margin-bottom: 24px;
+      border: 3px solid #333;
+      box-shadow: 0 0 0 6px #1a1a1a;
     }
-    .links {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
+
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      letter-spacing: -0.3px;
     }
-    .links a {
-      display: block;
-      padding: 12px;
-      background: #2a2a2a;
-      color: #fff;
-      text-decoration: none;
-      border-radius: 10px;
+
+    .bio {
+      color: #999;
       font-size: 0.95rem;
-      transition: background 0.2s;
-    }
-    .links a:hover {
-      background: #3a3a3a;
+      line-height: 1.6;
     }
   </style>
 </head>
 <body>
   <div class="card">
-    <img src="https://github.com/yourusername.png" alt="프로필" class="avatar">
-    <h1>이름 / 닉네임</h1>
+    <!-- 여기 프로필 사진 주소를 넣어 -->
+    <img src="https://i.imgur.com/jvw5z5L.png" alt="프로필" class="avatar">
+    
+    <h1>실수/해수/미사/테제</h1>
     <p class="bio">
-      한 줄 소개<br>
-      두 번째 줄 소개
+      2DALL｜오오에｜우오토<br>
+      20대 여성
+      오오에｜오오사키/신바시/타케시바 위주 올캐
+      우오토｜오크지/바데니/카이도/자이츠
+      체인소 맨｜마키마/덴지/아키
+      기타｜가비지 타임/사이키 쿠스오의 재난/골든 카무이/죠죠 4,5 부/데스 노트/오버워치/엘소드 ETC
     </p>
-    <div class="links">
-      <a href="https://github.com/yourusername" target="_blank">GitHub</a>
-      <a href="https://twitter.com/yourusername" target="_blank">Twitter</a>
-      <a href="mailto:you@email.com">Email</a>
-    </div>
   </div>
 </body>
 </html>
